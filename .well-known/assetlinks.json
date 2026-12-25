@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.c4pcamacho.twa",
+        "sha256_cert_fingerprints": ["C1:B2:64:D8:65:BD:07:F7:82:85:63:01:BC:C2:82:81:93:C5:BE:BB:E2:12:78:57:90:18:21:19:6E:97:3F:E7"]
+      }
+    }]
+    
